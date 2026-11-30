@@ -43,7 +43,7 @@
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "typescript": "^5.5.0",
+    "typescript": "^7.0.0",
     "happy-dom": "^21.0.0",
     "vite-plus": "catalog:"
   },
