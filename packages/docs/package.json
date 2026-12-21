@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "@hookform/resolvers": "^7.0.0",
-    "fumadocs-core": "16.20.4",
+    "fumadocs-core": "17.0.2",
     "fumadocs-mdx": "16.1.2",
     "fumadocs-ui": "npm:@fumadocs/base-ui@16.20.4",
     "gitvfs": "workspace:*",
