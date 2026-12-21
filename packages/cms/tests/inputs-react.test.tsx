@@ -17,7 +17,10 @@ beforeEach(() => {
   root = createRoot(container)
 })
 
-afterEach(() => {
+afterEach(async () => {
+  // AutoForm focuses the first invalid input 50ms after a failed submit; let that timer fire
+  // while the DOM still exists, or it throws "document is not defined" after teardown.
+  await act(() => new Promise((resolve) => setTimeout(resolve, 60)))
   act(() => root.unmount())
   container.remove()
 })
